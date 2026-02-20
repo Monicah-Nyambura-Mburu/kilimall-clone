@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Killimall UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="top-left">
+      <span>Seller Center</span>
+      <span>Download App</span>
+    </div>
+    <div class="top-right">
+      <span>Help Center</span>
+      <span>Kenya ▾</span>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="main-header">
+   <div class="logo">
+  <img src="./icon_164_x3.webp" alt="Kilimall Logo">
+</div>
+
+    <div class="search-box">
+      <input type="text" placeholder="I'm looking for...">
+      <button>🔍</button>
+    </div>
+
+    <div class="header-actions">
+      <div class="cart">
+        🛒 Cart (<span id="cart-count">0</span>)
+      </div>
+      <div class="account">
+        👤 Monicah Mburu ▾
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV TABS -->
+  <div class="nav-tabs">
+    <span>What's New</span>
+    <span>Flash Sale</span>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="category-title">☰ Category</div>
+      <ul>
+        <li>TV, Audio & Video</li>
+        <li>Shoes</li>
+        <li>Phones & Accessories</li>
+        <li>Home & Kitchen</li>
+        <li>Health & Beauty</li>
+        <li>Appliances</li>
+        <li>Bags</li>
+        <li>Computers & Accessories</li>
+        <li>Clothes</li>
+      </ul>
+    </aside>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Refurbished Phones Clearance Sale</h2>
+        <p>Up to 50% OFF</p>
+        <button>Shop Now</button>
+      </div>
+    </section>
+
+  </div>
+  <div class="banner-container">
+    <div class="promo-card blue-gradient">
+        <div class="content">
+            <h2 class="category"><i class="icon-lipstick"></i> Appliances</h2>
+            <p class="product-name">Euroken 50L Standing <br>Full Gas Cooker</p>
+            <div class="price-tag">KSh 13,999</div>
+            <p class="old-price">KSh 20,000</p>
+        </div>
+        <img src="./260207155346_7a5341347fe5d29f2fcc8107b797ab47.webp" alt="Sadoer Set" class="product-img">
+    </div>
+    <div class="promo-card blue-gradient">
+        <div class="content">
+            <h2 class="category"><i class="icon-lipstick"></i> LADY'S FASHION</h2>
+            <p class="product-name">SADOER 4 in 1 Set</p>
+            <div class="price-tag">KSh 499</div>
+            <p class="old-price">KSh 999</p>
+        </div>
+        <img src="./250910063328_de9fe9ab72cd001d80c0c059660529b5.webp" alt="Sadoer Set" class="product-img">
+    </div>
+    <!-- <div class="promo-card blue-gradient">
+        <div class="content">
+            <h2 class="category"><i class="icon-lipstick"></i> Appliances</h2>
+            <p class="product-name">14PCS Non Stick <br>Cookware Set</p>
+            <div class="price-tag">KSh 3,499</div>
+            <p class="old-price">KSh 5,999</p>
+        </div>
+        <img src="./251029040059_c191ff5adbeebfd2863acacbba2960fe.webp" alt="Sadoer Set" class="product-img">
+    </div> -->
+    <div class="promo-card blue-gradient">
+        <div class="content">
+            <h2 class="category"><i class="icon-shoe"></i> FASHION SHOES</h2>
+            <p class="product-name">Men's Sneakers</p>
+            <div class="price-tag">KSh 1,329</div>
+            <p class="old-price">KSh 3,999</p>
+        </div>
+        <img src="./5322_06914548051612191.webp" alt="Sneakers" class="product-img shoe-tilt">
+    </div>
+    </div>
+  <!-- FLASH SALE SECTION -->
+<section class="flash-sale">
+
+  <div class="flash-header">
+    <div class="flash-left">
+      <span class="flash-icon">⚡</span>
+      <h2>Flash Sale</h2>
+      <span class="countdown">
+        Ends in 
+        <span id="hours">00</span> :
+        <span id="minutes">00</span> :
+        <span id="seconds">00</span>
+      </span>
+    </div>
+    <a href="#">View more</a>
+  </div>
+
+  <div class="flash-products" id="flash-products">
+  </div>
+  
+
+</section>
+<section class="hot-categories">
+  <h2 class="section-title">Hot Category</h2>
+  <div class="category-grid" id="categoryGrid">
+    
+    </div>
+</section>
+
+
+  <!-- <main class="page-container"> -->
+  
+  <section class="banner-section">
+    <div class="banner-grid" id="bannerContainer"></div>
+  </section>
+
+  <!-- <section class="category-section">
+    <h2 class="section-title">Hot Category</h2>
+    <div class="category-grid" id="categoryContainer"></div>
+  </section> -->
+
+  <section class="new-products-section">
+    <div class="section-header">
+      <h2 class="section-title">What's New</h2>
+      <a href="#" class="view-more">View More</a>
+    </div>
+    <div class="product-row" id="newProductsContainer"></div>
+  </section>
+
+</main>
+
+  <div class="new-products" id="new-products">
+  </div>
+  
+<article class="about-section">
+  <h1>Kilimall - Online Shopping in Kenya</h1>
+  <p>Kilimall is Kenya's leading online shopping mall. It was launched in June 2014 with the mission of "Enriching Lives for Africa."</p>
+  
+  <p>Kilimall serves a retail-customer base that continues to grow exponentially...</p>
+
+  <h3>Why Choose Kilimall?</h3>
+  <ul class="trust-list">
+    <li><strong>Trustworthy Reviews:</strong> Read thousands of verified customer reviews...</li>
+    <li><strong>Secure Payments:</strong> Use secure local payment methods like Mpesa, Airtel Money...</li>
+    <li><strong>Parcel Tracking:</strong> Track your orders step-by-step from picking to delivery...</li>
+    <li><strong>Trusted Sellers:</strong> Shop from certified sellers offering over 1 million products...</li>
+    <li><strong>Great Discounts:</strong> Enjoy significant discounts on high-quality products...</li>
+    <li><strong>Big Brands:</strong> APPLE, SAMSUNG, SONY, HISENSE, TCL, and more...</li>
+    <li><strong>Rewards Program:</strong> Earn daily coins through sign-ins, registrations, and more...</li>
+  </ul>
+</article>
+
+<section class="seo-content">
+    <div class="about-text">
+        <h2>Kilimall - Online Shopping in Kenya</h2>
+        <p>Kilimall is Kenya's leading online shopping mall, launched in June 2014.</p>
+        
+        <h3>Why Choose Kilimall?</h3>
+        <ul class="benefit-list">
+            <li><span class="check">✓</span> <strong>Secure Payments:</strong> Local methods like Mpesa.</li>
+            <li><span class="check">✓</span> <strong>Trusted Sellers:</strong> Over 1 million products.</li>
+        </ul>
+    </div>
+
+    <div class="product-directory">
+        <h3>Shop Smart Across 10M+ Products:</h3>
+        <div class="directory-item">
+            <span class="icon">📺</span> <strong>Major Home Appliances:</strong> TVs, Refrigerators, etc.
+        </div>
+        </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-column">
+        <h4>Shopping Guide</h4>
+        <a href="#">How do I pay?</a>
+        <a href="#">Flash Sale</a>
+    </div>
+    <div class="footer-column">
+        <h4>Customer Help</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Account Settings</a>
+    </div>
+    <div class="footer-column">
+        <h4>Business</h4>
+        <a href="#">Want to be a seller?</a>
+        <a href="#">KiliShop</a>
+    </div>
+    <div class="footer-column">
+        <h4>Kilimall International</h4>
+        <a href="#">Contact Us</a>
+        <a href="#">Sitemap</a>
+    </div>
+</footer>
+<footer class="site-footer">
+  <div class="footer-bar footer-top">
+    <div class="social-links">
+      <span>Stay Connected:</span>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <div class="app-downloads">
+      <span>Download App:</span>
+      <img src="google-play.png" alt="Google Play">
+      <img src="app-store.png" alt="App Store">
+    </div>
+  </div>
+
+  <div class="footer-bar payment-methods">
+    <img src="mpesa.png" alt="M-Pesa">
+    <img src="airtel.png" alt="Airtel">
+    <img src="visa.png" alt="Visa">
+    <img src="mastercard.png" alt="Mastercard">
+    </div>
+
+  <div class="brand-directory">
+    <div class="brand-col">
+      <span>VITRON</span>
+      <span>Lyons</span>
+      <span>Volsmart</span>
+    </div>
+    <div class="brand-col">
+      <span>Artel</span>
+      <span>ECOMAX</span>
+      <span>SONAR</span>
+    </div>
+    </div>
+
+  <div class="copyright">
+    <p>MALL | SELLER | MOBILE APP</p>
+    <p>Copyright 2026 Kilimall, All rights reserved.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
